@@ -1,0 +1,9 @@
+{
+	"id": "folder-hider",
+	"name": "Folder Hider",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "A simple plugin to hide folders from appearing in the explorer",
+	"author": "miyucomics",
+	"isDesktopOnly": false
+}

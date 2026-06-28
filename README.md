@@ -1,0 +1,1 @@
+Just an incredibly basic plugin that dynamically injects a CSS element in order to hide specified folders from the tree view. I have an `attachments` folder where all my attachments like images go but most of the time, I don't need to see it there taking up space so this plugin just makes it go away.
